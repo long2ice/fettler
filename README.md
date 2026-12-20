@@ -1,7 +1,7 @@
 # Fettler
 
 [![image](https://img.shields.io/pypi/v/fettler.svg?style=flat)](https://pypi.python.org/pypi/fettler)
-[![image](https://img.shields.io/github/license/long2ice/fettler)](https://github.com/long2ice/fettler)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/long2ice/fettler/blob/master/LICENSE)
 [![pypi](https://github.com/long2ice/fettler/actions/workflows/pypi.yml/badge.svg)](https://github.com/long2ice/fettler/actions/workflows/pypi.yml)
 [![ci](https://github.com/long2ice/fettler/actions/workflows/ci.yml/badge.svg)](https://github.com/long2ice/fettler/actions/workflows/ci.yml)
 
@@ -77,4 +77,4 @@ See [examples](./examples) to see how to add cache refresh policy in you applica
 
 ## License
 
-This project is licensed under the [Apache-2.0](./LICENSE) License.
+This project is licensed under the [MITNC-1.0](./LICENSE) License.
